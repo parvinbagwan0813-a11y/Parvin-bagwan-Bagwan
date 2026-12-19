@@ -1,0 +1,6 @@
+{
+  "name": "ToolLoop API",
+  "description": "An API and interactive workbench for a multi-tool research agent using DuckDuckGo, Wikipedia, arXiv, PubMed, and an OpenAI-compatible LLM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

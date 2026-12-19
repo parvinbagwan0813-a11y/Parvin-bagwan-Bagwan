@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean prose styling for markdown agent responses */
+.agent-prose p {
+  margin-top: 0.65rem;
+  margin-bottom: 0.65rem;
+  line-height: 1.65;
+}
+.agent-prose p:first-child {
+  margin-top: 0;
+}
+.agent-prose p:last-child {
+  margin-bottom: 0;
+}
+.agent-prose h1,
+.agent-prose h2,
+.agent-prose h3,
+.agent-prose h4 {
+  font-weight: 600;
+  color: #0f172a;
+  margin-top: 1.15rem;
+  margin-bottom: 0.45rem;
+  line-height: 1.35;
+}
+.agent-prose h1 { font-size: 1.25rem; }
+.agent-prose h2 { font-size: 1.1rem; }
+.agent-prose h3 { font-size: 1rem; }
+.agent-prose ul,
+.agent-prose ol {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  padding-left: 1.35rem;
+}
+.agent-prose ul { list-style-type: disc; }
+.agent-prose ol { list-style-type: decimal; }
+.agent-prose li {
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+  line-height: 1.6;
+}
+.agent-prose a {
+  color: #1d4ed8;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.agent-prose a:hover {
+  color: #1e40af;
+}
+.agent-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}
+.agent-prose pre {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  padding: 0.85rem 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+.agent-prose pre code {
+  background-color: transparent;
+  color: inherit;
+  padding: 0;
+  font-size: inherit;
+}
+.agent-prose blockquote {
+  border: 1px solid #e2e8f0;
+  background-color: #f8fafc;
+  padding: 0.65rem 0.9rem;
+  border-radius: 6px;
+  color: #475569;
+  margin: 0.75rem 0;
+}
+.agent-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.875rem;
+}
+.agent-prose th,
+.agent-prose td {
+  border: 1px solid #e2e8f0;
+  padding: 0.45rem 0.65rem;
+  text-align: left;
+}
+.agent-prose th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
